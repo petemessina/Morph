@@ -1,0 +1,82 @@
+{
+    "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.23/MicrosoftTeams.schema.json",
+    "manifestVersion": "1.23",
+    "version": "1.0.0",
+    "id": "9ab34f2c-c089-4a97-90db-594fbcbe37e4",
+    "developer": {
+        "name": "Teams App, Inc.",
+        "websiteUrl": "https://www.example.com",
+        "privacyUrl": "https://www.example.com/privacy",
+        "termsOfUseUrl": "https://www.example.com/termofuse"
+    },
+    "icons": {
+        "color": "color.png",
+        "outline": "outline.png"
+    },
+    "name": {
+        "short": "Morphlocal",
+        "full": "full name for Morph"
+    },
+    "description": {
+        "short": "Short description of Morph",
+        "full": "Full description of Morph"
+    },
+    "accentColor": "#FFFFFF",
+    "webApplicationInfo": {
+        "id": "0d5a6b4e-3c2a-4f3f-9981-03529ff55234",
+        "resource": "https://AnyValue"
+    },
+    "authorization": {
+        "permissions": {
+            "resourceSpecific": [
+                {
+                    "name": "ChannelMessage.Read.Group",
+                    "type": "Application"
+                },
+                {
+                    "name": "ChatMessage.Read.Chat",
+                    "type": "Application"
+                }
+            ]
+        }
+    },
+    "bots": [
+        {
+            "botId": "0d5a6b4e-3c2a-4f3f-9981-03529ff55234",
+            "scopes": [
+                "groupChat",
+                "copilot",
+                "personal"
+            ],
+            "supportsFiles": false,
+            "isNotificationOnly": false,
+            "commandLists": [
+                {
+                    "scopes": [
+                        "groupChat",
+                        "copilot",
+                        "personal"
+                    ],
+                    "commands": [
+                        {
+                            "title": "How can you help me?",
+                            "description": "How can you help me?"
+                        },
+                        {
+                            "title": "Forecast the weather tomorrow in San Francisco.",
+                            "description": "Can you forecast the tomorrow weather in San Francisco for me?"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "composeExtensions": [],
+    "configurableTabs": [],
+    "staticTabs": [],
+    "permissions": [
+        "identity",
+        "messageTeamMembers"
+    ],
+    "validDomains": []
+}

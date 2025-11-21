@@ -416,3 +416,12 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# Compiled Packages
+appPackage.*.zip
+appPackage.zip
+
+# AppSettings
+appsettings.*.json
+appsettings.json
+.env*
